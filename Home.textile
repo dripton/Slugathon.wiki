@@ -10,7 +10,7 @@ Here are screenshots of the masterboard and a battle map:
 
 (TODO: I'm trying, but the images aren't showing up yet.)
 
-!imageurl!:http://ripton.net/slugathon/Slugathon-board-thumb.png
-!imageurl!:http://ripton.net/slugathon/woods-thumb.png
+!imageurl:http://ripton.net/slugathon/Slugathon-board-thumb.png!
+!imageurl:http://ripton.net/slugathon/woods-thumb.png!
 
 Please don't start reporting bugs or requesting features yet, as the basic functionality is not yet complete.

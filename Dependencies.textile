@@ -1,0 +1,12 @@
+Slugathon needs the following:
+
+    * Python 2.6+
+    * Twisted 2.0+
+          o ZopeInterface 3.0.0+ 
+    * PyGTK 2.12+
+          o GTK+ 2.12+ 
+          o PyGObject 2.12.1+
+          o PyCairo 1.0.2+ 
+    * py.test 0.8+ (if you want to run the unit tests) 
+
+Note: The PickCarry dialog currently uses a PyGTK 2.14 feature, which would bump the required PyGTK and GTK+ versions.  But I'm leaning toward changing that code to be compatible with 2.12 before the alpha release.

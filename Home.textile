@@ -8,7 +8,7 @@ Slugathon is written in Python, using Twisted for the networking and PyGTK for t
 
 Please don't start reporting bugs or requesting features yet, as the basic functionality is not yet complete.
 
-There may be more information at <a href=http://dripton.github.com/Slugathon/>the static homepage here</a>
+There may be more information at <a href=http://dripton.github.com/Slugathon/>the static web page here</a>.
 
 Here are screenshots of the masterboard and a battle map:
 

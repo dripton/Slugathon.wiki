@@ -11,6 +11,8 @@ Releases:
 
 Perhaps when we have real version numbers we can add more tags to precisely schedule issues into exact releases.
 
+Note that if we finish something "prematurely", we can change its release to reflect when it was done.
+
 Issue types:
 
 * bug -- Some feature of the software is not working as designed.

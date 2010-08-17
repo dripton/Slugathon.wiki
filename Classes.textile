@@ -1,12 +1,10 @@
 Server-side
-
     * Server
     * User
     * Realm
     * Dice 
 
 Client-side
-
     * Client
     * Connect
     * NewGame
@@ -39,7 +37,6 @@ Client-side
     * Summon 
 
 Shared state
-
     * Game
     * Player
     * Legion

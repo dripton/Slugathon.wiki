@@ -1,4 +1,4 @@
-Start with http://www.python.org/doc/essays/styleguide.html
+Start with "Python Style Guide":http://www.python.org/doc/essays/styleguide.html
 
 No tabs in code, period. Spaces only.
 

@@ -2,7 +2,7 @@ The central class is Server, which represents a single game server. A Server can
 
 When a Client connects to a Server, it gets back a list of existing Games and Users connected to the server, with high-level summary data about each current Game. Anteroom displays this information. Each User needs a unique player name and a matching password. (For now these are added by hand to a text file; we can do something more elaborate later.)
 
-Any user can use the NewGame? dialog to set up a new Game. Attributes that can be attached to a game include a unique name, time formed, minimum and maximum number of players, and a time limit for players to join before the game starts. (Later we might add things like settings for optional rules, whether AIs are welcome, minimum karma to play, passwords for private games, etc.)
+Any user can use the NewGame dialog to set up a new Game. Attributes that can be attached to a game include a unique name, time formed, minimum and maximum number of players, and a time limit for players to join before the game starts. (Later we might add things like settings for optional rules, whether AIs are welcome, minimum karma to play, passwords for private games, etc.)
 
 Other clients can join games, as players or spectators, by selecting them in Anteroom. When a user chooses to join a game, his client should receive the full stream of events so far for that game. (Not just a dump of the current state. The full event stream is more expensive, but allows full undo / redo / rewind/ fast-forward, and allows one code path instead of two.)
 

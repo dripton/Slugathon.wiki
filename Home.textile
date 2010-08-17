@@ -1,4 +1,6 @@
-h1. Slugathon
+(wiki conversion from Trac in progress...)
+
+Slugathon
 
 Slugathon is a free (licensed under the GPLv2) clone of the classic Avalon Hill boardgame Titan. The focus is on playing against other humans across the Internet.
 
@@ -9,3 +11,17 @@ But it's not complete vaporware either -- there's quite a bit of code, which you
 Slugathon is written in Python, using Twisted for the networking and PyGTK for the GUI. The work is all done on Linux, but it'll be portable to Windows and MacOS as well before release.
 
 Here are early screenshots of the masterboard and a battle map (click to enlarge): 
+
+Please don't start reporting bugs or requesting features yet, as the basic functionality is not yet complete.
+
+Other Wiki pages
+
+    * GameOverview
+    * GameRequirements
+    * GameClasses
+    * GameRankings
+    * GameActions
+    * CodingStandards
+    * SoftwareDependencies 
+
+The SourceForge project page is here 

@@ -10,5 +10,5 @@ Please don't start reporting bugs or requesting features yet, as the basic funct
 
 Here are screenshots of the masterboard and a battle map:
 
-!http://ripton.net/slugathon/Slugathon-board-thumb.png!
-!http://ripton.net/slugathon/woods-thumb.png!
+!http://dripton.github.com/Slugathon/Slugathon-board-thumb.png!
+!http:///dripton.github.com/Slugathon/woods-thumb.png!

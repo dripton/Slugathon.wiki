@@ -1,0 +1,32 @@
+The GitHub issue tracker currently just has tags, not fixed categories, severities, issue types, etc.  This page is for explaining what all those tags mean.
+
+Note that the color coding feature of GitHub issues is not currently working for me.  (I use the latest Firefox in KDE on Gentoo Linux.)  If it starts working for me, I'll try to color-code the tags to indicates which ones go together.
+
+Releases:
+
+* alpha -- This needs to be done before the first alpha release
+* beta -- This needs to be done before the first beta release
+* release -- This needs to be done before version 1.0
+* someday -- This can be done after version 1.0
+
+Perhaps when we have real version numbers we can add more tags to precisely schedule issues into exact releases.
+
+Issue types:
+
+* bug -- Some feature of the software is not working as designed.
+* feature -- An enhancement to make the software do something it doesn't do yet, other than fix a bug.
+* refactor -- Some code works but is ugly or hard to maintain, and should be cleaned up.
+* task -- Something that needs to be done, other than editing software.
+
+Categories:
+
+* ai -- Related to the computer player ("Artificial Intelligence")
+* gui -- Related to the graphics
+* game -- Related to the game rules
+* network -- Related to the network protocol
+* test -- Related to unit or functional testing
+* infrastructure -- Outside the core game software itself.  Installers, hosting, bug tracking, etc.
+
+Miscellaneous:
+
+* easy -- This indicates something that seems like it should be simple.

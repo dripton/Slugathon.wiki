@@ -4,6 +4,8 @@ No tabs in code, period. Spaces only.
 
 No code past column 79.
 
+No trailing whitespace.  (I recommend enabling a Git hook for this.)
+
 Continuation lines should be indented two spaces (half of a full four-space indent) past the continued line.
 
 Prefer "double-quotes" to 'single-quotes'.  (It's easier to grep through the code if you don't have to check for both kinds of quotes.)

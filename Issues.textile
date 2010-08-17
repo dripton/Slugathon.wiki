@@ -6,12 +6,12 @@ Releases:
 
 * alpha -- This needs to be done before the first alpha release
 * beta -- This needs to be done before the first beta release
-* release -- This needs to be done before version 1.0
+* release -- This needs to be done before we can declare version 1.0
 * someday -- This can be done after version 1.0
 
-Perhaps when we have real version numbers we can add more tags to precisely schedule issues into exact releases.
+When we have more precise version numbers, we can make tags for them.
 
-Note that if we finish something "prematurely", we can change its release to reflect when it was done.
+Note that if we finish something "early", we can change its release tag to reflect when it was done.  (So currently all the closed issues are tagged alpha.)
 
 Issue types:
 

@@ -1,10 +1,10 @@
 Slugathon needs the following:
 
-    * Python 2.6+
+    * Python 2.6+ (but not Python 3)
     * Twisted 2.0+
           o ZopeInterface 3.0.0+ 
     * PyGTK 2.12+
           o GTK+ 2.12+ 
           o PyGObject 2.12.1+
           o PyCairo 1.0.2+ 
-    * py.test 0.8+ (if you want to run the unit tests) 
+    * py.test 0.8+ (only if you want to run the unit tests) 

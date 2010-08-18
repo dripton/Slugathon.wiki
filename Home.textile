@@ -12,5 +12,5 @@ There may be more information at <a href=http://dripton.github.com/Slugathon/>th
 
 Here are screenshots of the masterboard and a battle map:
 
-!http://dripton.github.com/Slugathon/Slugathon-board-thumb.png!
-!http:///dripton.github.com/Slugathon/woods-thumb.png!
+!images/Slugathon-board-thumb.png!
+!images/woods-thumb.png!

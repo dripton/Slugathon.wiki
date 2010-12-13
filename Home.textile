@@ -1,6 +1,6 @@
 Slugathon is a free (licensed under the GPLv2) clone of the classic Avalon Hill boardgame Titan. The focus is on playing against other humans across the Internet.
 
-Sorry, it's not quite playable yet. (I expect it will be fairly soon.  Really.  Check the issue tracker, and see how few bugs are left with "alpha" status.) If you want to play Titan on your computer right now, check out <a href=http://colossus.sf.net>Colossus</a>.
+It's playable, but not easy to install yet.  If you want to give it a shot, check out the instructions in README.txt.  Or you might want to try <a href=http://colossus.sf.net>Colossus</a>.
 
 But it's not complete vaporware either -- there's quite a bit of code, which you can see using the Source or Commit links at the top of the page, or by cloning the repository.
 

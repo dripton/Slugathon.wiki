@@ -8,3 +8,4 @@ Slugathon needs the following:
           o PyGObject 2.12.1+
           o PyCairo 1.0.2+ 
     * py.test 0.8+ (only if you want to run the unit tests) 
+    * PyWin32 (only on Windows)

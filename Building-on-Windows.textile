@@ -19,7 +19,7 @@ Before building on Windows for the first time, you need to install the dependenc
   * Zope Interface
     o http://pypi.python.org/packages/2.7/z/zope.interface/zope.interface-3.8.0-py2.7-win32.egg#md5=5c985df0467e8727e8c8675abd0621c0
     o Rather than downloading it, do c:\python27\scripts\easy_install.exe install zope.interface
-    o cd \python27\lib\site-packages\zope and create a zero-byte __init__.py
+    o cd \python27\lib\site-packages\zope and create a zero-byte ==__init__.py==
 
   * Twisted
     o http://twistedmatrix.com/Releases/Twisted/11.0/Twisted-11.0.0.winxp32-py2.7.msi

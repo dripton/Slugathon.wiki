@@ -6,8 +6,6 @@ But it's not complete vaporware either -- there's quite a bit of code, which you
 
 Slugathon is written in Python, using Twisted for the networking and PyGTK for the GUI. The work is all done on Linux, but it'll be portable to Windows and MacOS as well before release.
 
-Please don't start reporting bugs or requesting features yet, as the basic functionality is not yet complete.
-
 Here are screenshots of the masterboard and a battle map:
 
 !http://github.com/dripton/Slugathon/wiki/Slugathon-board-thumb.png!

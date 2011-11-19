@@ -2,7 +2,7 @@ The GitHub issue tracker currently just has tags, not fixed categories, severiti
 
 Note that the color coding feature of GitHub issues is not currently working for me.  (I use the latest Firefox in KDE on Gentoo Linux.)  If it starts working for me, I'll try to color-code the tags to indicates which ones go together.
 
-Releases:
+Milestones:
 
 * alpha -- This needs to be done before the first alpha release
 * beta -- This needs to be done before the first beta release

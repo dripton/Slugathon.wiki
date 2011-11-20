@@ -50,3 +50,6 @@ http://www.gtk.org/download/macos.php
 * Running the game
   o vim ~/.slugathon/globalprefs/passwd  (add yourname:yourpass)
   o slugathon-client
+
+
+(Note: I haven't got PyInstaller working yet on the Mac.  64-bit Mac OS is not supported in PyInstaller 1.5..1, but is supported in svn trunk.  But svn trunk has other problems.  So I'll try again when it stabilizes.) 

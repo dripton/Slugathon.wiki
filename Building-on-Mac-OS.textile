@@ -1,0 +1,49 @@
+Before building on Mac OS for the first time, you need to install the dependencies:
+
+I used Mac OS X 10.7 Lion.  You can probably get it to work with 10.5 Leopard or 10.6 Snow Leopard.  I failed to get jhbuild to work on 10.4 Tiger.
+
+* Xcode
+  o Download Xcode from the Mac App Store (free, but requires registration and credit card)
+  o Click the installer
+
+* Git
+  o Download Git from http://code.google.com/p/git-osx-installer/downloads/detail?name=git-1.7.7.3-intel-universal-snow-leopard.dmg&can=3&q=&sort=-uploaded
+  o Click the installer
+
+* jhbuild, GTK, Python, PyGTK
+  o Download http://git.gnome.org/browse/gtk-osx/plain/gtk-osx-build-setup.sh
+  o sh gtk-osx-build-setup.sh
+  o Add the following to your ~/.bash_profile: export PATH=:~/.local/bin:~/gtk/inst/bin:$PATH
+  o source ~/.bash_profile
+  o sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
+  o sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
+  o jhbuild bootstrap
+  o jhbuild build python
+  o jhbuild build meta-gtk-osx-bootstrap
+  o jhbuild build meta-gtk-osx-core
+  o jhbuild build meta-gtk-osx-pycairo
+  o jhbuild build pygtk
+
+* Twisted and py.test
+  o cd ~/Downloads
+  o curl -O http://python-distribute.org/distribute_setup.py
+  o python distribute_setup.py
+  o curl https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+  o python get-pip.py
+  o pip install twisted
+  o pip install pytest
+
+* Slugathon
+  o cd ~/Source
+  o git clone git://github.com/dripton/Slugathon.git
+  o cd Slugathon
+  o python ./setup.py build
+  o python ./setup.py install
+
+* Unit tests
+  o cd slugathon
+  o py.test
+
+* Running the game
+  o vim ~/.slugathon/globalprefs/passwd  (add yourname:yourpass)
+  o slugathon-client

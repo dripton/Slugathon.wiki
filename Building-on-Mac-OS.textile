@@ -1,6 +1,9 @@
 Before building on Mac OS for the first time, you need to install the dependencies:
 
-I used Mac OS X 10.7 Lion.  You can probably get it to work with 10.5 Leopard or 10.6 Snow Leopard.  I failed to get jhbuild to work on 10.4 Tiger.
+I used Mac OS X 10.7 Lion.  You can probably get it to work (with slight changes) on 10.5 Leopard or 10.6 Snow Leopard.  I failed to get jhbuild to work at all on 10.4 Tiger.
+
+I started here:
+http://www.gtk.org/download/macos.php
 
 * Xcode
   o Download Xcode from the Mac App Store (free, but requires registration and credit card)

@@ -16,8 +16,8 @@ http://www.gtk.org/download/macos.php
 * jhbuild, GTK, Python, PyGTK
   o Download http://git.gnome.org/browse/gtk-osx/plain/gtk-osx-build-setup.sh
   o sh gtk-osx-build-setup.sh
-  o Add the following to your ~/.bash_profile: export PATH=:~/.local/bin:~/gtk/inst/bin:$PATH
-  o source ~/.bash_profile
+  o Add the following to your $HOME/.bash_profile: export PATH=:~/.local/bin:~/gtk/inst/bin:$PATH
+  o source $HOME/.bash_profile
   o sudo ln -s /usr/bin/gcc /usr/bin/gcc-4.2
   o sudo ln -s /usr/bin/g++ /usr/bin/g++-4.2
   o jhbuild bootstrap

@@ -10,7 +10,7 @@ http://www.gtk.org/download/macos.php
   o Click the installer
 
 * Git
-  o Download Git from http://code.google.com/p/git-osx-installer/downloads/detail?name=git-1.7.7.3-intel-universal-snow-leopard.dmg&can=3&q=&sort=-uploaded
+  o Download Git from http://code.google.com/p/git-osx-installer/downloads/detail?name=git-1.7.7.3-intel-universal-snow-leopard.dmg
   o Click the installer
 
 * jhbuild, GTK, Python, PyGTK

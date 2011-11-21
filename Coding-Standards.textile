@@ -23,7 +23,7 @@ Avoid unnecessary coupling:
 
     * Follow the Law of Demeter. Objects should only talk to immediately contained objects, objects passed in as parameters, and to objects they create. 
 
-Initialize instances as thoroughly as possible in __init__, rather than tweaking them after creation.
+Initialize instances as thoroughly as possible in ==__init__==, rather than tweaking them after creation.
 
 Raw data should go in separate Python modules with "data" in their names. Keep live code out of these modules; they should be easily editable by non-programmers. (Simplified Python is cleaner than XML, and avoids needing libraries or custom parsers.)
 

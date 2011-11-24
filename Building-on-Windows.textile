@@ -35,6 +35,6 @@ Checkout the Slugathon source with Git from c:\src, or download the zip file fro
 c:
 cd src\Slugathon
 python setup.py install
-python c:\pyinstaller-1.5.1\pyinstaller.py slugathon-client.spec
+python c:\pyinstaller-1.5.1\pyinstaller.py slugathon.spec
 
-It will create dist\slugathon-client.exe
+It will create dist\slugathon.exe

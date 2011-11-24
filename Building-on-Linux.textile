@@ -1,18 +1,18 @@
 Before building Slugathon on Linux, you need to install the dependencies.  This is easy because your distribution's package manager probably has packages for all of them, but the exact names will vary by distribution.
 
-You need a new enough version of your distribution that it comes with Python 2.6.x or 2.7.x.  Then you need to tell your package manager to install PyGTK and Twisted.  (And you might as well get py.test while you're at it, though it's optional.)
+You need a new enough version of your distribution that it comes with Python 2.6.x or 2.7.x.  Then you need to tell your package manager to install PyGTK and Twisted.  If you have 2.6, you also need the argparse module.  (It's included in 2.7.)  (And you might want py.test while you're at it, though it's optional.)
 
 * Gentoo
-  o sudo emerge dev-python/twisted dev-python/pygtk dev-python/pytest
+  o sudo emerge dev-python/twisted dev-python/pygtk dev-python/pytest dev-python/argparse
 
 * Ubuntu (9.04+) or Debian (6.0+)
-  o sudo apt-get install python-twisted python-gtk2 python-py
+  o sudo apt-get install python-twisted python-gtk2 python-py python-argparse
 
 * Red Hat Enterprise or CentOS (6.0+)
-  o sudo yum install pygtk2 python-twisted
+  o sudo yum install pygtk2 python-twisted python-argparse
 
 * Fedora (11+)
-  o sudo yum install pygtk2 python-twisted python-pytest
+  o sudo yum install pygtk2 python-twisted python-pytest python-argparse
 
 I don't have an Arch or Slackware or Mint or SuSE or *BSD box handy, but if you run any of those you're clearly smart enough to figure it out.
 

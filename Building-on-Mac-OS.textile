@@ -6,9 +6,7 @@ I started here:
 http://www.gtk.org/download/macos.php
 
 * Xcode
-  o Download Xcode 
-    o from the Mac App Store (free, but requires registration and credit card)
-    o or from Mac Dev Center (free, but requires registration)
+  o Download Xcode from the Mac App Store (free, but requires registration and credit card) or from Mac Dev Center (free, but requires registration)
   o Click the installer
 
 * Git

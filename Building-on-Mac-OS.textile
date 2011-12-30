@@ -24,7 +24,7 @@ http://www.gtk.org/download/macos.php
   o jhbuild build python
   o jhbuild build meta-gtk-osx-bootstrap
   o jhbuild build meta-gtk-osx-core
-  o jhbuild build meta-gtk-osx-pycairo
+  o jhbuild buildone pycairo
   o jhbuild build pygtk
 
 * Twisted and py.test

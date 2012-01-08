@@ -2,6 +2,7 @@ I currently have a local Jenkins setup for Slugathon on my home network.  I'd li
 
 There are two nodes, the master, running on a Gentoo Linux box, and a Windows slave, running on an old laptop with Windows XP.  Once I manage to get PyInstaller working on Mac OS, I'll need a Mac slave as well.
 
+bq. 
 Node: Master  
 Labels: linux
 
@@ -43,3 +44,4 @@ python \pyinstaller\pyinstaller.py slugathon.spec
 
 Archive the artifacts  **/slugathon.exe
 TODO: Figure out how to copy slugathon.exe to Github Downloads
+bq. 

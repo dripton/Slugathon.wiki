@@ -31,4 +31,15 @@ Public JUnit test result report **/junit.xml
 Report Violations  pep8 0 999 999 **/pip8.out
 
 
+Job: Slugathon_Windows
+Restrict where this project can be run: windows
 
+Git repositories: http://github.com/dripton/Slugathon.git
+Build Triggers: Poll SCM * * * * *
+
+Execute Windows batch command
+python setup.py install
+python \pyinstaller\pyinstaller.py slugathon.spec
+
+Archive the artifacts  **/slugathon.exe
+TODO: Figure out how to copy slugathon.exe to Github Downloads

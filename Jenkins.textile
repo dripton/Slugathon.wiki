@@ -2,6 +2,9 @@ I currently have a local Jenkins setup for Slugathon on my home network.  I'd li
 
 There are two nodes, the master, running on a Gentoo Linux box, and a Windows slave, running on an old laptop with Windows XP.  Once I manage to get PyInstaller working on Mac OS, I'll need a Mac slave as well.
 
+Jenkins is the latest stable version, currently 1.446.  Jenkins plugins used include Git, Violations, and Cobertura.  Dependencies on the Master include py.test, pytest-cov, and virtualenv.
+
+
 Node: Master  
 Labels: linux
 

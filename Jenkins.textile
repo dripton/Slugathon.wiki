@@ -1,0 +1,34 @@
+I currently have a local Jenkins setup for Slugathon on my home network.  I'd like to eventually relocate it to The Cloud(tm), but that can wait.
+
+There are two nodes, the master, running on a Gentoo Linux box, and a Windows slave, running on an old laptop with Windows XP.  Once I manage to get PyInstaller working on Mac OS, I'll need a Mac slave as well.
+
+Node: Master  
+Labels: linux
+
+Slave: vito  
+Labels: windows
+
+Job: Slugathon
+Restrict where this project can be run: Label Expression: linux
+Source Code Management: Git Repositories  URL http://github.com/dripton/Slugathon.git
+Repository browser: githubweb  URL https://github.com/dripton/Slugathon/
+
+Build Triggers   Poll SCM  Schedule * * * * *
+
+Build
+Execute shell
+python -m virtualenv --distribute --system-site-packages /tmp/sjvenv
+source /tmp/sjvenv/bin/activate
+python setup.py build || exit 1
+python setup.py install
+python -m py.test -v --junitxml junit.xml --cov slugathon --cov-report=xml slugathon/test || exit 1
+find -name "*.py" -execdir /usr/bin/pyflakes {} \+ || exit 1
+pep8 -r . > pep8.out
+
+Post-build Actions
+Publish Cobertura Coverage Report **/coverage.xml
+Public JUnit test result report **/junit.xml
+Report Violations  pep8 0 999 999 **/pip8.out
+
+
+

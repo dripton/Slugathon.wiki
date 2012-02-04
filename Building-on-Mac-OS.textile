@@ -27,14 +27,13 @@ http://www.gtk.org/download/macos.php
   o jhbuild buildone pycairo
   o jhbuild build pygtk
 
-* Twisted and py.test
+* distribute, pip, Twisted, py.test, and trueskill
   o cd ~/Downloads
   o curl -O http://python-distribute.org/distribute_setup.py
   o python distribute_setup.py
   o curl https://raw.github.com/pypa/pip/master/contrib/get-pip.py
   o python get-pip.py
-  o pip install twisted
-  o pip install pytest
+  o pip install twisted pytest trueskill
 
 * Slugathon
   o cd ~/Source
@@ -52,4 +51,4 @@ http://www.gtk.org/download/macos.php
   o slugathon-client
 
 
-(Note: I haven't got PyInstaller working yet on the Mac.  64-bit Mac OS is not supported in PyInstaller 1.5..1, but is supported in svn trunk.  But svn trunk has other problems.  So I'll try again when it stabilizes.) 
+(Note: I haven't got PyInstaller working yet on the Mac.  64-bit Mac OS is not supported in PyInstaller 1.5..1, but is supported in the latest git versions.  But they have other problems.  Still working on it.  When it's done, Mac will be an easy install like Windows.)

@@ -25,6 +25,9 @@ Before building on Windows for the first time, you need to install the dependenc
     o http://twistedmatrix.com/Releases/Twisted/11.0/Twisted-11.0.0.winxp32-py2.7.msi
     o Rather than downloading it, do c:\python27\scripts\easy_install.exe install twisted
 
+  * trueskill
+    o c:\python27\scripts\easy_install.exe trueskill
+
   * PyInstaller
     o http://files.zibricky.org/pyinst/pyinstaller-1.5.1.zip
     o Unzip it to c:\  (it will create \pyinstaller-1.5.1)

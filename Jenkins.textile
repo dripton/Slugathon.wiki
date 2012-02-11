@@ -43,6 +43,6 @@ Build Triggers: Poll SCM ==* * * * *==
 Execute Windows batch command
 python setup.py install
 python \pyinstaller\pyinstaller.py slugathon.spec
+python \bin\upload-exe-to-github USERNAME PASSWORD
 
 Archive the artifacts  ==**/slugathon.exe==
-TODO: Figure out how to copy slugathon.exe to Github Downloads

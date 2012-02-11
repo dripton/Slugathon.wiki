@@ -25,13 +25,13 @@ source /tmp/sjvenv/bin/activate
 python setup.py build || exit 1
 python setup.py install
 python -m py.test -v --junitxml junit.xml --cov slugathon --cov-report=xml slugathon/test || exit 1
-find -name "*.py" -execdir /usr/bin/pyflakes {} \+ || exit 1
+pyflakes . | awk -F\: '{printf "%s:%s: [E]%s\n", $1, $2, $3}' > pyflakes.out
 pep8 -r . > pep8.out
 
 Post-build Actions
 Publish Cobertura Coverage Report ==**/coverage.xml==
 Public JUnit test result report ==**/junit.xml==
-Report Violations  pep8 0 999 999 ==**/pip8.out==
+Report Violations  pep8 0 999 999 ==**/pep8.out==  pylint 0 999 999 **/pyflakes.out
 
 
 Job: Slugathon_Windows

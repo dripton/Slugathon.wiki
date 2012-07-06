@@ -4,7 +4,7 @@ You need a new enough version of your distribution that it comes with Python 2.6
 
 * Gentoo
   o sudo emerge dev-python/twisted dev-python/pygtk dev-python/pytest dev-python/argparse dev-python/pip
-  o pip install trueskill
+  o sudo pip install trueskill
 
 * Ubuntu (9.04+) or Debian (6.0+)
   o sudo apt-get install python-twisted python-gtk2 python-py python-argparse python-pip

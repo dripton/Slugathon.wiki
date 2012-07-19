@@ -2,7 +2,7 @@ We use the "TrueSkill (tm)":https://research.microsoft.com/en-us/projects/truesk
 
 Players are ranked by their order of elimination in the game, so getting knocked out first is worse than getting knocked out last.  In the event of a mutual titan kill, the players involved tie.
 
-TrueSkill features two internal variables that describe the player's ranking.  mu is the estimated skill level, and theta is the range of uncertainty about the skill level.  mu goes up with wins and down with losses, factoring in the skill of the opponents.  theta tends to go down over time.  The visible TrueSkill ranking is mu - 3 * theta, rounded down to the next lowest integer, with a floor of zero.
+TrueSkill features two internal variables that describe the player's ranking.  mu is the estimated skill level, and theta is the range of uncertainty about the skill level.  mu goes up with wins and down with losses, factoring in the skill of the opponents.  theta tends to go down over time.  The visible TrueSkill ranking is mu - 3 * theta, rounded down to the next lowest integer, with a floor of 1.
 
 We currently use the default values of mu (25) and theta (8.33333333).  That gives new players a visible TrueSkill of zero.
 

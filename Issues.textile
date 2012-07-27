@@ -1,24 +1,18 @@
 The GitHub issue tracker currently just has tags, not fixed categories, severities, issue types, etc.  This page is for explaining what all those tags mean.
 
-Note that the color coding feature of GitHub issues is not currently working for me.  (I use the latest Firefox in KDE on Gentoo Linux.)  If it starts working for me, I'll try to color-code the tags to indicates which ones go together.
-
 Milestones:
 
-* alpha -- This needs to be done before the first alpha release
-* beta -- This needs to be done before the first beta release
-* release -- This needs to be done before we can declare version 1.0
-* someday -- This can be done after version 1.0
+I think it's only worth thinking a couple of releases ahead.  Anything else goes into the "maybe someday" category.
 
-When we have more precise version numbers, we can make tags for them.
-
-Note that if we finish something "early", we can change its release tag to reflect when it was done.  (So currently all the closed issues are tagged alpha.)
+Note that if we finish something early, we can change its release tag to reflect when it was done.
 
 Issue types:
 
 * bug -- Some feature of the software is not working as designed.
 * feature -- An enhancement to make the software do something it doesn't do yet, other than fix a bug.
 * refactor -- Some code works but is ugly or hard to maintain, and should be cleaned up.
-* task -- Something that needs to be done, other than editing software.
+* doc -- Documentation
+* task -- Something else needs to be done.
 
 Categories:
 
@@ -32,3 +26,5 @@ Categories:
 Miscellaneous:
 
 * easy -- This indicates something that seems like it should be simple.
+* invalid -- This bug report or feature request turned out to be wrong.
+* wontfix -- I don't want to do this.

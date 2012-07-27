@@ -10,4 +10,12 @@ Once a game starts (either by the maximum number of players having joined, or at
 
 When a game starts, towers are rolled for, then players pick colors in ascending order of tower number. When all colors have been assigned, the starting 8-high legions are placed in their towers, and the first player is given priority to start his turn.
 
-(To be continued...) 
+On the first turn, each player must split his 8-high legion into 2 4-high legions, each with one lord.    (On future turns, legions can be split voluntarily, as long as each remaining legion has at least 2 creatures.)  Then movement is rolled and he has to move at least one of his legions.  If he moves onto an enemy legion then the engagement must be resolved.  Finally, any legions that moved to a hex where their creatures can recruit can muster a reinforcement, unless they already contain 7 creatures.
+
+During the engagement phase, the defender first gets a chance to flee, unless his legion contains a lord.  If the defender does not flee then either player can concede, or they can negotiate a settlement (involving at least one legion being eliminated), or they can fight.  The winner, if any, gets points for the value of the loser, or half-points if it fled.
+
+When legions fight, the defender enters his creatures onto the battle map first, then the attacker enters.  Any creatures in contact exchange attacks and counter-attacks.  Rangestrikers can rangestrike enemies, without risking counter-attack.  The attacker can summon an angel or archangel (once per turn, if he has one in an un-engaged legion) on the first turn after he kills an opposing creature, or after the battle.  The defender can recruit a reinforcement at the start of battle turn 4.  The battle continues until at least one side is completely destroyed, or until 7 turns are over and the attacker takes a time loss.  Except in the case of a time loss, the winner earns points for the defeated legion.
+
+Every 100 points, a player gets to acquire an angel (if the scoring legion has room).  Every 500 points, the player can take an archangel instead.  A player's Titan also gains a point of power every 100 points.
+
+When a Titan dies, his player is out and the player who killed his titan gets half-points for his remaining legions.  Note that such half-points do not count for angels or archangels.  The last player with a surviving titan wins; if the last two players eliminate each other's titans in the same battle turn then it's a draw.

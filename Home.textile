@@ -2,7 +2,7 @@ Slugathon is a free (licensed under the GPLv2) clone of the classic Avalon Hill 
 
 It's playable, but there isn't a public server up yet.  (Soon!)  If you want to give it a shot, check out the instructions in <a href=https://github.com/dripton/Slugathon/blob/master/README.txt>README.txt</a>.
 
-Slugathon is written in Python, using Twisted for the networking and PyGTK for the GUI. The work is all done on Linux, but it'll be portable to Windows and MacOS as well before release.
+Slugathon is written in Python, using Twisted for the networking and PyGTK for the GUI.  It works on Linux, Windows, and Mac OS.  (It's a bit painful to install on Windows and Mac OS though.)
 
 Here are screenshots of the masterboard and a battle map:
 

@@ -1,12 +1,15 @@
-Slugathon needs the following:
+Slugathon needs the following.  I'm not sure about exact minimum versions with the port to Python 3 and PyGI, but these will work.
 
-    * Python 2.6+ (but not Python 3)
-    * Twisted 2.0+
-          o ZopeInterface 3.0.0+
-          o PyWin32 (only on Windows)
-    * PyGTK 2.14+
-          o GTK+ 2.14+
-          o PyGObject 2.12.1+
-          o PyCairo 1.0.2+
-    * py.test 0.8+ (only if you want to run the unit tests)
-    * trueskill (the one on PyPI)
+From apt:
+
+    * Python 3.8.10
+    * python3-gi 3.36.0
+    * python3-gi-cairo 3.36.0
+
+From pip:
+
+    * Twisted 21.7.0
+          o ZopeInterface 5.4.0
+          o PyWin32 (only on Windows, not sure which version)
+    * pytest 6.2.5 (only if you want to run the unit tests)
+    * trueskill 0.4.5
